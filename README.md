@@ -36,7 +36,7 @@ https://www.opicalc.com/developers?utm_source=github&utm_medium=readme&utm_campa
 
 ## Setup
 
-Get a free API key at [opicalc.com/developers](https://www.opicalc.com/developers?utm_source=npm&utm_medium=developer_referral&utm_campaign=api_sdk_release_2026q4&utm_content=mcp_readme). This package runs locally over stdio and uses your own OpiCalc key; endpoint access depends on your OpiCalc plan. Keep the key in your local MCP client configuration, never commit that configuration, and use synthetic examples while evaluating.
+Get a free API key at [opicalc.com/developers](https://www.opicalc.com/developers/sandbox?utm_source=github&utm_medium=developer_referral&utm_campaign=api_sdk_release_2026q4&utm_content=mcp_readme#dashboard). This package runs locally over stdio and uses your own OpiCalc key; endpoint access depends on your OpiCalc plan. Keep the key in your local MCP client configuration, never commit that configuration, and use synthetic examples while evaluating.
 
 Calculator results include a source reference, stated limitations, and a `not_independently_validated` status. Check the formula, units, population and local guidance before clinical use. Do not send patient data unless your organization has separately confirmed the applicable data rights, privacy terms and safeguards.
 
