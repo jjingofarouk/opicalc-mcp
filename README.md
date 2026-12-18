@@ -8,6 +8,20 @@ Gives AI assistants (Claude Desktop, Cursor, Antigravity, VS Code Copilot) direc
 - `search_calculators`, `get_calculator_schema`, & `compute_calculator` (1,602+ searchable calculator pages; 161 compute implementations)
 - `search_clinical_guidelines` (national & society guidelines)
 
+## Release status
+
+This repository contains the 1.0.1 source. The npm registry currently lists
+1.0.0 as the latest published version. Use the local setup below to run this
+checkout, or use the npm setup for the published release. The official MCP
+Registry entry is pending publication of the matching npm package.
+
+## Run this checkout
+
+Clone https://github.com/jjingofarouk/opicalc-mcp and run
+`OPICALC_API_KEY=your_key node bin/opicalc-mcp.mjs` from the repository root.
+The server communicates over standard input and output. Create a sandbox key at
+https://www.opicalc.com/developers.
+
 ## Setup
 
 Get a free API key at [opicalc.com/developers](https://www.opicalc.com/developers?utm_source=npm&utm_medium=developer_referral&utm_campaign=api_sdk_release_2026q4&utm_content=mcp_readme). This package runs locally over stdio and uses your own OpiCalc key; endpoint access depends on your OpiCalc plan. Keep the key in your local MCP client configuration, never commit that configuration, and use synthetic examples while evaluating.
