@@ -73,6 +73,10 @@ a drug by name. Keep your API key in the client configuration and out of prompts
 - [OpenAPI definition](https://www.opicalc.com/api/v1/openapi.json)
 - [Medication-list screening guide](https://www.opicalc.com/developers/use-cases/medication-list-screening?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=medication_guide)
 
+## Directory submission
+
+[ToolIndex](https://toolindex.org/)
+
 ## License
 
 MIT — [OpiCalc](https://www.opicalc.com)
