@@ -51,6 +51,28 @@ list the available tools without an API key. To make a sample search, set
 `OPICALC_API_KEY` in your environment and run
 `node examples/inspect.mjs --search`. The search uses a request from your plan.
 
+## First drug search
+
+After creating a sandbox key, run this from a checkout of this repository:
+
+```bash
+OPICALC_API_KEY="your_sandbox_key" node examples/inspect.mjs --search
+```
+
+The example initializes the MCP server, lists its tools and calls `search_drugs` with
+`{"q":"amoxicillin","limit":2}`. It uses a real API request. A missing or invalid
+key returns an error, and some other tools require a paid plan.
+
+In your MCP client, you can also ask the assistant to use `search_drugs` to find
+a drug by name. Keep your API key in the client configuration and out of prompts.
+
+## API resources
+
+- [Developer portal and sandbox](https://www.opicalc.com/developers?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=first_search)
+- [REST API reference](https://www.opicalc.com/developers/docs?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=rest_reference)
+- [OpenAPI definition](https://www.opicalc.com/api/v1/openapi.json)
+- [Medication-list screening guide](https://www.opicalc.com/developers/use-cases/medication-list-screening?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=medication_guide)
+
 ## License
 
 MIT — [OpiCalc](https://www.opicalc.com)
