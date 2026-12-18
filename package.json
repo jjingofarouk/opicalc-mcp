@@ -1,0 +1,37 @@
+{
+  "name": "@jjingofaroukk/opicalc-mcp",
+  "version": "1.0.1",
+  "mcpName": "io.github.jjingofarouk/opicalc",
+  "description": "Official Model Context Protocol (MCP) server for the OpiCalc Clinical & Drug API: drug monographs, interaction screening, clinical calculators, and guidelines.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "opicalc",
+    "drug-interactions",
+    "clinical-calculators",
+    "medical-ai",
+    "healthcare"
+  ],
+  "homepage": "https://www.opicalc.com/developers/docs#sdks",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jjingofarouk/opicalc-mcp.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "opicalc-mcp": "./bin/opicalc-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/opicalc-mcp.mjs",
+    "test": "node --test test/mcp.test.mjs"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jjingofarouk/opicalc",
+  "description": "Clinical drug reference, interaction screening, calculators and guideline search.",
+  "repository": {
+    "url": "https://github.com/jjingofarouk/opicalc-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@jjingofaroukk/opicalc-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OPICALC_API_KEY",
+          "description": "Your OpiCalc API key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
