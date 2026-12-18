@@ -20,7 +20,7 @@ Registry entry is pending publication of the matching npm package.
 Clone https://github.com/jjingofarouk/opicalc-mcp and run
 `OPICALC_API_KEY=your_key node bin/opicalc-mcp.mjs` from the repository root.
 The server communicates over standard input and output. Create a sandbox key at
-https://www.opicalc.com/developers.
+https://www.opicalc.com/developers?utm_source=github&utm_medium=readme&utm_campaign=opicalc_mcp.
 
 ## Setup
 
