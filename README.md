@@ -1,5 +1,15 @@
 # `@jjingofaroukk/opicalc-mcp`
 
+## Install the 1.0.1 GitHub release
+
+The release includes an installable artifact and SHA-256 checksums. Registry releases are published separately.
+
+```bash
+npm install -g https://github.com/jjingofarouk/opicalc-mcp/releases/download/v1.0.1/jjingofaroukk-opicalc-mcp-1.0.1.tgz
+```
+
+[View release and checksums](https://github.com/jjingofarouk/opicalc-mcp/releases/tag/v1.0.1)
+
 Official **Model Context Protocol (MCP)** server for the **OpiCalc Clinical & Drug API**.
 
 Directory submission: [ToolIndex](https://toolindex.org/).
