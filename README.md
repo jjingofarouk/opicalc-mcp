@@ -44,6 +44,13 @@ Add to your MCP client config (e.g. Claude Desktop `claude_desktop_config.json`,
 }
 ```
 
+## Inspect the server
+
+From a checkout, run `node examples/inspect.mjs` to check the MCP handshake and
+list the available tools without an API key. To make a sample search, set
+`OPICALC_API_KEY` in your environment and run
+`node examples/inspect.mjs --search`. The search uses a request from your plan.
+
 ## License
 
 MIT — [OpiCalc](https://www.opicalc.com)
