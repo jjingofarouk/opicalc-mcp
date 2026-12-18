@@ -83,7 +83,7 @@ a drug by name. Keep your API key in the client configuration and out of prompts
 - [Developer portal and sandbox](https://www.opicalc.com/developers?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=first_search)
 - [REST API reference](https://www.opicalc.com/developers/docs?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=rest_reference)
 - [OpenAPI definition](https://www.opicalc.com/api/v1/openapi.json)
-- [Medication-list screening guide](https://www.opicalc.com/developers/use-cases/medication-list-screening?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=medication_guide)
+- [Medication-list screening guide](https://www.opicalc.com/developers/docs?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=medication_guide#interactions-batch)
 
 ## License
 
