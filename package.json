@@ -32,6 +32,6 @@
   },
   "scripts": {
     "start": "node ./bin/opicalc-mcp.mjs",
-    "test": "node --test test/mcp.test.mjs"
+    "test": "node --test test/*.test.mjs"
   }
 }

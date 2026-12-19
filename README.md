@@ -74,6 +74,22 @@ Add to your MCP client config (e.g. Claude Desktop `claude_desktop_config.json`,
 }
 ```
 
+## Try a REST interaction lookup
+
+For a server-side integration, create a sandbox key in the
+[developer portal](https://www.opicalc.com/developers/sandbox?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=rest_example#dashboard).
+From this checkout, run the [synthetic lookup example](examples/interaction-lookup.mjs)
+with Node.js 18 or newer.
+
+```bash
+OPICALC_API_KEY="your_sandbox_key" node examples/interaction-lookup.mjs
+```
+
+The example handles HTTP errors and keeps the key in the authorization header.
+An absent interaction record does not establish clinical safety. Review the
+[API reference](https://www.opicalc.com/developers/docs) for response fields,
+plan limits and data-handling guidance.
+
 ## Inspect the server
 
 From a checkout, run `node examples/inspect.mjs` to check the MCP handshake and
