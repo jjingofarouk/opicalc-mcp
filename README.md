@@ -132,3 +132,8 @@ See the [OpiCalc API examples](https://github.com/jjingofarouk/opicalc-api-examp
 ## Directory listing
 
 Find OpiCalc MCP on [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-jjingofarouk-opicalc-mcp-ffc13569).
+
+
+## MCP directory
+
+[OpiCalc on Glama](https://glama.ai/mcp/servers/jjingofarouk/opicalc-mcp) lists the server tools and directory quality score. Glama also provides an [MCP Inspector](https://glama.ai/mcp/inspector) for compatible servers.
