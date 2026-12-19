@@ -1,4 +1,22 @@
-# `@jjingofaroukk/opicalc-mcp`
+# OpiCalc MCP Server
+
+Connect an MCP client to OpiCalc’s clinical reference API. The hosted server
+uses OAuth and the connected account’s OpiCalc API key. Available operations
+and usage limits depend on the account’s API plan.
+
+## Connect to the hosted server
+
+- Setup instructions: [mcp.opicalc.com](https://mcp.opicalc.com/)
+- Streamable HTTP endpoint: `https://mcp.opicalc.com/mcp`
+- [Create an OpiCalc sandbox key](https://www.opicalc.com/developers/sandbox?utm_source=github&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=hosted_mcp#dashboard)
+- [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/com.opicalc.mcp%2Fopicalc/versions/latest)
+
+In a client that supports remote MCP and OAuth, add the endpoint as a custom
+server and follow the OpiCalc consent screen. Enter your API key only on the
+OpiCalc consent page. Workspace administrators may need to enable custom
+connectors. Use synthetic inputs while evaluating the integration.
+
+## Run locally over stdio
 
 ## Install the 1.0.1 GitHub release
 
@@ -22,10 +40,10 @@ Gives AI assistants (Claude Desktop, Cursor, Antigravity, VS Code Copilot) direc
 
 ## Release status
 
-This repository contains the 1.0.1 source. The npm registry currently lists
-1.0.0 as the latest published version. Use the local setup below to run this
-checkout, or use the npm setup for the published release. The official MCP
-Registry entry is pending publication of the matching npm package.
+The local stdio source is version 1.0.1. The GitHub release above includes
+that version as an installable tarball. The npm registry currently lists
+1.0.0 as its latest version. The hosted server has a separate remote entry
+in the official MCP Registry, linked above.
 
 ## Run this checkout
 
