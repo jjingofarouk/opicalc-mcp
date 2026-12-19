@@ -88,6 +88,10 @@ An absent interaction record does not establish clinical safety. Review the
 [API reference](https://www.opicalc.com/developers/docs) for response fields,
 plan limits and data-handling guidance.
 
+## Other integrations
+
+For workflow automation, the [OpiCalc n8n node](https://github.com/jjingofarouk/opicalc-n8n) provides drug search, interaction lookup, laboratory conversion and supported calculator operations. The [n8n guide](https://www.opicalc.com/developers/integrations/n8n?utm_source=github&utm_medium=developer_referral&utm_campaign=mcp_n8n_crosslink) includes setup instructions.
+
 ## Inspect the server
 
 From a checkout, run `node examples/inspect.mjs` to check the MCP handshake and
