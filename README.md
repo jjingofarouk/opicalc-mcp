@@ -128,3 +128,7 @@ MIT — [OpiCalc](https://www.opicalc.com)
 ## More integration examples
 
 See the [OpiCalc API examples](https://github.com/jjingofarouk/opicalc-api-examples) for Postman, server-side agent tools, and laboratory and imaging requests.
+
+## Directory listing
+
+Find OpiCalc MCP on [TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-jjingofarouk-opicalc-mcp-ffc13569).
