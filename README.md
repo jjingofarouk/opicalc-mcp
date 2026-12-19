@@ -16,8 +16,6 @@ server and follow the OpiCalc consent screen. Enter your API key only on the
 OpiCalc consent page. Workspace administrators may need to enable custom
 connectors. Use synthetic inputs while evaluating the integration.
 
-## Run locally over stdio
-
 ## Install the 1.0.1 GitHub release
 
 The release includes an installable artifact and SHA-256 checksums. Registry releases are published separately.
@@ -58,14 +56,14 @@ Get a free API key at [opicalc.com/developers](https://www.opicalc.com/developer
 
 Calculator results include a source reference, stated limitations, and a `not_independently_validated` status. Check the formula, units, population and local guidance before clinical use. Do not send patient data unless your organization has separately confirmed the applicable data rights, privacy terms and safeguards.
 
-Add to your MCP client config (e.g. Claude Desktop `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Antigravity MCP settings):
+Add to your MCP client config (e.g. Claude Desktop `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Antigravity MCP settings). This configuration pins the GitHub release above:
 
 ```json
 {
   "mcpServers": {
     "opicalc": {
       "command": "npx",
-      "args": ["-y", "@jjingofaroukk/opicalc-mcp"],
+      "args": ["-y", "https://github.com/jjingofarouk/opicalc-mcp/releases/download/v1.0.1/jjingofaroukk-opicalc-mcp-1.0.1.tgz"],
       "env": {
         "OPICALC_API_KEY": "opc_live_YOUR_API_KEY"
       }
