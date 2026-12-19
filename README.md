@@ -1,5 +1,7 @@
 # `@jjingofaroukk/opicalc-mcp`
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jjingofarouk-opicalc-mcp-ffc13569/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jjingofarouk-opicalc-mcp-ffc13569)
+
 ## Install the 1.0.1 GitHub release
 
 The release includes an installable artifact and SHA-256 checksums. Registry releases are published separately.
