@@ -124,3 +124,7 @@ a drug by name. Keep your API key in the client configuration and out of prompts
 ## License
 
 MIT — [OpiCalc](https://www.opicalc.com)
+
+## More integration examples
+
+See the [OpiCalc API examples](https://github.com/jjingofarouk/opicalc-api-examples) for Postman, server-side agent tools, and laboratory and imaging requests.
