@@ -44,6 +44,19 @@ that version as an installable tarball. The npm registry currently lists
 1.0.0 as its latest version. The hosted server has a separate remote entry
 in the official MCP Registry, linked above.
 
+## Install with Homebrew
+
+The [OpiCalc Homebrew tap](https://github.com/jjingofarouk/homebrew-opicalc)
+provides the local stdio server on macOS and Linux.
+
+```bash
+brew install jjingofarouk/opicalc/opicalc-mcp
+```
+
+If Homebrew requests trust, review the tap formula first. Set
+`OPICALC_API_KEY` in your MCP client environment and use `opicalc-mcp` as
+the command. [Create a sandbox key](https://www.opicalc.com/developers/sandbox?utm_source=homebrew&utm_medium=developer_referral&utm_campaign=opicalc_mcp&utm_content=mcp_readme).
+
 ## Run in a container
 
 Build locally from this checkout with `docker build -t opicalc-mcp:local .`.
