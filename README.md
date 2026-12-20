@@ -44,6 +44,24 @@ that version as an installable tarball. The npm registry currently lists
 1.0.0 as its latest version. The hosted server has a separate remote entry
 in the official MCP Registry, linked above.
 
+## Run in a container
+
+Build locally from this checkout with `docker build -t opicalc-mcp:local .`.
+The [1.0.1 release](https://github.com/jjingofarouk/opicalc-mcp/releases/tag/v1.0.1)
+also includes Linux amd64 and arm64 Docker archives. Download both archives and `container-sha256.txt` to verify both, then load
+the archive for your architecture.
+
+```bash
+shasum -a 256 -c container-sha256.txt
+docker load -i opicalc-mcp-1.0.1-linux-amd64.tar.gz
+docker run --rm -i -e OPICALC_API_KEY ghcr.io/jjingofarouk/opicalc-mcp:1.0.1
+```
+
+The archive loads a local image tag. The GHCR registry publication is a
+separate step and is not implied by the tag. Set `OPICALC_API_KEY` in your
+environment before running the container. The server uses standard input
+and output. Do not place the key in an image or commit it.
+
 ## Run this checkout
 
 Clone https://github.com/jjingofarouk/opicalc-mcp and run
