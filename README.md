@@ -1,5 +1,7 @@
 # OpiCalc MCP Server
 
+Directory submission: [ToolIndex](https://toolindex.org/).
+
 Connect an MCP client to OpiCalc’s clinical reference API. The hosted server
 uses OAuth and the connected account’s OpiCalc API key. Available operations
 and usage limits depend on the account’s API plan.
@@ -28,7 +30,6 @@ npm install -g https://github.com/jjingofarouk/opicalc-mcp/releases/download/v1.
 
 Official **Model Context Protocol (MCP)** server for the **OpiCalc Clinical & Drug API**.
 
-Directory submission: [ToolIndex](https://toolindex.org/).
 
 Gives AI assistants (Claude Desktop, Cursor, Antigravity, VS Code Copilot) direct access to:
 - `search_drugs` & `get_drug_monograph` (7,953+ structured monographs)
